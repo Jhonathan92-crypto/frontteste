@@ -102,7 +102,7 @@ export default function Login() {
         setLoginSucesso(false);
 
         try {
-            const resposta = await fetch('http://localhost:3000/usuarios/login', {
+            const resposta = await fetch('https://backteste-bice.vercel.app/usuarios/login', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
